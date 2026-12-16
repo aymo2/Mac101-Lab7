@@ -36,7 +36,7 @@ int main() {
         {"Jamaica Center-Parsons/Archer (LAST STOP)"}
     };
 
-    int (number_of_stops) = sizeof(stops)/ sizeof(stops[0]);
+    int (number_of_stops) = sizeof(stops) / sizeof(stops[0]);
 
     // Math to get size of array for our loop
 
